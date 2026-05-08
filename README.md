@@ -27,22 +27,22 @@ O sistema é modularizado para facilitar a compreensão do caminho de dados (*da
 ## 🚀 Passo a Passo para Execução
 
 ### 1. Download dos Arquivos
-1.  Faça o download do arquivo `MIPS-Logisim.circ` presente neste repositório.
-2.  Faça o download do arquivo binário `software` que contém as instruções de máquina.
+1.  Faça o download do arquivo `MIPS-Logisim.circ` presente neste repositório. `Arquivos\Processador\MIPS-Logisim.circ`
+2.  Faça o download do arquivo binário `software` que contém as instruções de máquina. `Arquivos\Processador\software`
 
 ### 2. Abrir no Logisim
-1.  Abra o software e vá em `File > Open`.
+1.  Abra o software e vá em `Arquivo > Abrir`.
 2.  Selecione o arquivo `MIPS-Logisim.circ`.
 
 ### 3. Carregar o Software na Memória
-1.  No circuito `main`, localize o componente de memória **ROM** (Unidade de Instruções).
+  1.  No circuito `main`, localize o componente de memória **ROM** (Unidade de Instruções).
 2.  Clique com o **botão direito** sobre a memória ROM.
 3.  Selecione a opção **"Carregar Imagem..."** (Load Image).
 4.  Selecione o arquivo binário que você baixou no Passo 1.
 
 ### 4. Configurar e Iniciar a Simulação
-*   Vá ao menu **Simulate > Tick Frequency** e selecione uma frequência (ex: **4 Hz** ou **8 Hz**).
-*   Certifique-se de que a opção **Simulation Enabled** esteja marcada.
+*   Vá ao menu **Simular > Frequência de pulso** e selecione uma frequência (ex: **4 Hz** ou **8 Hz**).
+*   Certifique-se de que a opção **Habilitar Simulação** esteja marcada.
 *   Pressione `Ctrl + K` para iniciar o clock.
 > Garanta que o pino ***Clear*** está com valor 0;
 ---
